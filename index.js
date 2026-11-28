@@ -13,7 +13,7 @@
 const BK_CONFIG = {
   brand: "Reza Panel",
   product: "Reza Panel",
-  nodePrefix: "Reza Panel - ",
+  nodePrefix: "💞t.me/BlueKnight_Net - ",
   channelUrl: "https://t.me/",
   sponsorName: "Reza Panel",
   sponsorUrl: "https://t.me/",
@@ -124,6 +124,41 @@ body{background-image:linear-gradient(135deg,rgba(8,8,30,.76),rgba(22,8,52,.56))
 .app-container,.cinema-header,.view,.card,.panel-card,.modal,.modal-content{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
 .cinema-header,.card,.panel-card,.modal-content{background:var(--reza-glass)!important;border-color:var(--reza-border)!important;box-shadow:0 12px 40px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.08)}
 button,.btn{border-radius:14px}
+
+/* REZA GATE RED GLASS REDESIGN — all views */
+:root{
+  --primary-red:#f01835;--primary-red-hover:#ff3652;
+  --red-glow:0 0 28px rgba(240,24,53,.38);
+  --card-bg:rgba(13,17,32,.78);--card-bg-subtle:rgba(20,25,43,.72);
+  --card-border:rgba(255,75,103,.20);--card-border-hover:rgba(255,55,83,.62);
+  --text-white:#f7f8ff;--text-gray:#aab2c7;--text-muted:#78839d;
+}
+html,body{min-height:100%;background-color:#080b16!important;color:#f7f8ff}
+body{background-image:radial-gradient(ellipse at 78% 8%,rgba(104,22,55,.24),transparent 38%),radial-gradient(ellipse at 8% 80%,rgba(35,34,100,.22),transparent 40%),linear-gradient(135deg,#070a14 0%,#101326 55%,#090b17 100%)!important;background-attachment:fixed!important}
+.cinema-bg{pointer-events:none;opacity:.9}.ambient-glow{background:radial-gradient(ellipse at 50% 15%,rgba(239,24,53,.16),transparent 65%)}
+.app-container{max-width:1500px;margin:0 auto;padding:18px 22px 36px}
+.cinema-header{position:sticky;top:8px;z-index:50;margin-bottom:22px;border:1px solid rgba(255,75,103,.22)!important;border-radius:20px!important;background:rgba(9,12,25,.82)!important;backdrop-filter:blur(22px);box-shadow:0 12px 38px rgba(0,0,0,.35),0 0 24px rgba(239,24,53,.08)}
+.header-inner{min-height:76px;padding:10px 16px;gap:14px}.brand-icon-box{border-radius:14px;border:1px solid rgba(255,55,83,.38);box-shadow:0 0 22px rgba(239,24,53,.16)}
+.brand-title .red-text,.accent-red{color:#ff304d!important}.header-nav{background:rgba(20,23,40,.82)!important;border:1px solid rgba(255,255,255,.07)!important;border-radius:15px;padding:5px;gap:4px}
+.nav-link{border-radius:11px!important}.nav-link.active{background:linear-gradient(135deg,#f01b3c,#9d102c)!important;color:white!important;box-shadow:0 5px 22px rgba(240,24,53,.36)}
+.header-actions a,.theme-toggle-btn,.hamburger-btn{border-radius:12px!important}
+.view-page{animation:rezaFade .28s ease both}@keyframes rezaFade{from{opacity:.35;transform:translateY(7px)}to{opacity:1;transform:none}}
+.view-page h1,.view-page h2,.view-page h3,.section-heading{letter-spacing:-.02em}
+.single-hero-card,.subs-container-card,.nodes-container-card,.usage-container-card,.panel-card,.stat-card,.location-card,.feature-card,.bku-card,.modal-content,.settings-card,.content-card{background:linear-gradient(145deg,rgba(22,27,48,.88),rgba(9,13,27,.86))!important;border:1px solid rgba(255,76,103,.22)!important;border-radius:20px!important;backdrop-filter:blur(18px);box-shadow:0 14px 42px rgba(0,0,0,.30),inset 0 1px rgba(255,255,255,.045)}
+.nodes-container-card,.subs-container-card{padding:22px!important}
+.node-card,.node-item,.config-card,.subscription-card,.usage-card{background:linear-gradient(145deg,rgba(25,30,51,.92),rgba(12,16,31,.92))!important;border:1px solid rgba(255,255,255,.085)!important;border-radius:18px!important;box-shadow:0 10px 28px rgba(0,0,0,.24)}
+.node-card:hover,.location-card:hover,.feature-card:hover{border-color:rgba(255,57,85,.55)!important;box-shadow:0 14px 34px rgba(0,0,0,.34),0 0 22px rgba(240,24,53,.12);transform:translateY(-2px)}
+.section-heading:before,.section-title:before{background:#f01835!important;box-shadow:0 0 14px rgba(240,24,53,.7)}
+button,.btn,.btn-primary-red,.btn-copy,.btn-node-copy{transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;border-radius:12px!important}
+.btn-primary-red,.btn-copy,.btn-node-copy,.btn-qr,.btn-node-qr{background:linear-gradient(135deg,#f21c40,#9f102e)!important;border:1px solid rgba(255,82,108,.38)!important;color:#fff!important;box-shadow:0 5px 18px rgba(240,24,53,.20)}
+button:hover,.btn:hover{filter:brightness(1.12);box-shadow:0 7px 22px rgba(240,24,53,.20)}
+input,select,textarea,.config-uri,.node-uri{background:rgba(5,9,20,.72)!important;border:1px solid rgba(255,255,255,.10)!important;color:#f7f8ff!important;border-radius:11px!important}
+input:focus,select:focus,textarea:focus{outline:none;border-color:rgba(255,65,95,.7)!important;box-shadow:0 0 0 3px rgba(240,24,53,.12)!important}
+table{border-collapse:separate;border-spacing:0 7px}th{color:#bfc7da}td{background:rgba(19,24,42,.62)}tr td:first-child{border-radius:10px 0 0 10px}tr td:last-child{border-radius:0 10px 10px 0}
+.mobile-bottom-nav,.mob-nav,.bottom-nav{background:rgba(8,11,23,.94)!important;border-top:1px solid rgba(255,68,96,.2)!important;backdrop-filter:blur(20px)}
+.mobile-drawer{background:rgba(10,13,27,.97)!important;border:1px solid rgba(255,75,103,.2)!important;border-radius:0 0 18px 18px;backdrop-filter:blur(20px)}
+.toast,.bk-toast{background:rgba(20,24,42,.96)!important;border:1px solid rgba(255,70,100,.35)!important;border-radius:12px!important}
+@media(max-width:760px){.app-container{padding:10px 10px 92px}.cinema-header{position:relative;top:0;margin-bottom:14px;border-radius:16px!important}.header-inner{padding:9px 11px;min-height:64px}.header-nav,.header-sponsor-link,.header-tg-link,.header-yt-btn{display:none!important}.brand-tagline{font-size:11px}.nodes-container-card,.subs-container-card{padding:14px!important}.node-card,.subscription-card{border-radius:16px!important}.view-page{width:100%;overflow:hidden}.section-heading{font-size:22px}}
 `; }
   static getAppJs() { return EMBEDDED_ASSETS.appJs; }
 
@@ -457,7 +492,7 @@ const DEFAULT_CONFIG = {
   subBase: process.env.SUB_BASE || '',
   forceHttps: process.env.FORCE_HTTPS === 'true' || false,
   allowLocalHostLinks: false,
-  nodePrefix: 'Reza Panel - ',
+  nodePrefix: '💞t.me/BlueKnight_Net - ',
   sniHy2: 'www.google.com',
   massProxyUrl: 'https://www.gstatic.com',
   enable: {
